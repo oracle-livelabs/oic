@@ -1,7 +1,35 @@
+# macOS metadata
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+labs/.DS_Store
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+env.sh
+
+# Editor files and temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and generated development artifacts
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.terraform/
+
+# Existing generated/package files
 **/*.rpm
 **/*.jar
 **/*.bin
 *.patch
-env.sh
-labs/.DS_Store
